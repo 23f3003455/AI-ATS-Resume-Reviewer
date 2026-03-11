@@ -102,7 +102,7 @@ Resume Parsing
 Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/ai-resume-reviewer.git
+git clone https://github.com/mohdshoebb/ai-resume-reviewer.git
 cd ai-resume-reviewer
 ```
 
